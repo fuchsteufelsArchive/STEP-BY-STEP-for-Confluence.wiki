@@ -1,1 +1,1 @@
-[End-User License Agreement (EULA) for Apps](https://dok.fuchsteufels.de/display/AK/End-User+License+Agreement+%28EULA%29+for+Apps) [Privacy Policy for Apps](https://dok.fuchsteufels.de/display/AK/Privacy+Policy+for+Apps)
+[End-User License Agreement (EULA) for Apps](https://dok.fuchsteufels.de/display/AK/End-User+License+Agreement+%28EULA%29+for+Apps)  |  [Privacy Policy for Apps](https://dok.fuchsteufels.de/display/AK/Privacy+Policy+for+Apps)
