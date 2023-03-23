@@ -20,8 +20,8 @@ Desktop, Mobile Web, Mobile App, Print
 
 ***
 
-* [Usage](https://github.com/fuchsteufelsArchive/STEP-BY-STEP-for-Confluence/wiki/Usage)
-* [FAQ / Troubleshooting](https://dok.fuchsteufels.de/pages/viewpage.action?pageId=14844147)
+* [Usage](./Usage)
+* [FAQ / Troubleshooting](./FAQ)
 
 
 
