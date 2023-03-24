@@ -22,11 +22,3 @@ Desktop, Mobile Web, Mobile App, Print
 
 * [Usage](./Usage)
 * [FAQ / Troubleshooting](./FAQ)
-
-
-
-***
-
-### Contact
-
-[support@fuchsteufels.de](mailto:support@fuchsteufels.de)
